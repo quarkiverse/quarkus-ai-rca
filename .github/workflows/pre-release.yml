@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     name: Validate release metadata
     steps:
-      - uses: radcortez/project-metadata-action@main
+      - uses: smallrye/project-metadata-action@main
         name: Retrieve project metadata
         id: metadata
         with:
